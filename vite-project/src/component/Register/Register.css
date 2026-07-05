@@ -1,0 +1,972 @@
+/* ===========================
+   Google Font
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #080B13;
+}
+
+/* ===========================
+   Main Section
+=========================== */
+
+.register {
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    padding: 120px 8% 80px;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, .65),
+            rgba(0, 0, 0, .75)),
+        url("../../assets/bg.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    overflow: hidden;
+}
+
+/* Dark Overlay */
+
+.overlay {
+
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(circle at right top,
+            rgba(255, 0, 0, .18),
+            transparent 45%),
+
+        radial-gradient(circle at left bottom,
+            rgba(255, 60, 0, .12),
+            transparent 40%);
+
+}
+
+/* Floating Effect */
+
+.particles {
+
+    position: absolute;
+    inset: 0;
+
+    background-image:
+
+        radial-gradient(#ff2e2e 1px, transparent 1px);
+
+    background-size: 80px 80px;
+
+    opacity: .15;
+
+    animation: moveParticle 18s linear infinite;
+
+}
+
+@keyframes moveParticle {
+
+    from {
+
+        transform: translateY(0);
+
+    }
+
+    to {
+
+        transform: translateY(-80px);
+
+    }
+
+}
+
+.container {
+
+    position: relative;
+
+    z-index: 2;
+
+}
+
+/* ===========================
+   Back Button
+=========================== */
+
+.back-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: #fff;
+
+    text-decoration: none;
+
+    padding: 14px 24px;
+
+    border-radius: 50px;
+
+    border: 1px solid rgba(255, 255, 255, .1);
+
+    background: rgba(255, 255, 255, .05);
+
+    backdrop-filter: blur(15px);
+
+    transition: .35s;
+
+}
+
+.back-btn:hover {
+
+    background: #ff2e2e;
+
+    transform: translateX(-6px);
+
+    box-shadow: 0 0 20px rgba(255, 0, 0, .45);
+
+}
+
+/* ===========================
+   Heading
+=========================== */
+
+.hero-title {
+
+    text-align: center;
+
+    margin: 60px 0;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-title h1 {
+
+    font-size: 95px;
+
+    font-weight: 900;
+
+    line-height: 1;
+
+    letter-spacing: 4px;
+
+    text-transform: uppercase;
+
+}
+
+.hero-title span {
+
+    color: #ff2e2e;
+
+}
+
+.hero-line {
+
+    width: 170px;
+
+    height: 5px;
+
+    border-radius: 50px;
+
+    margin: 28px auto;
+
+    background: #ff2e2e;
+
+    box-shadow: 0 0 20px rgba(255, 0, 0, .5);
+
+}
+
+.hero-title p {
+
+    color: #d4d4d4;
+
+    max-width: 760px;
+
+    margin: auto;
+
+    line-height: 1.8;
+
+    font-size: 18px;
+
+}
+
+.hero-title::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:420px;
+
+    height:420px;
+
+    background:rgba(255,0,0,.12);
+
+    filter:blur(140px);
+
+    left:50%;
+
+    top:20%;
+
+    transform:translate(-50%,-50%);
+
+    z-index:-1;
+
+}
+
+/* ===========================
+   Main Grid
+=========================== */
+
+.register-grid {
+    display: grid;
+    grid-template-columns: 68% 32%;
+    gap: 35px;
+    align-items: start;
+    max-width: 1500px;
+    margin: auto;
+}
+
+/* ===========================
+   Left Form Card
+=========================== */
+
+.left-card {
+
+    background: rgba(8, 12, 20, .82);
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, .08);
+
+    border-radius: 25px;
+
+    padding: 45px;
+
+    box-shadow:
+        0 10px 40px rgba(0, 0, 0, .45),
+        0 0 30px rgba(255, 0, 0, .10);
+
+    transition: all .35s ease;
+
+}
+
+.left-card:hover {
+
+    transform: translateY(-8px);
+
+    border-color: rgba(255, 46, 46, .55);
+
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, .55),
+        0 0 35px rgba(255, 46, 46, .30);
+
+}
+
+.left-card h2 {
+
+    color: #fff;
+
+    font-size: 32px;
+
+}
+
+.title-divider {
+
+    width: 70px;
+
+    height: 4px;
+
+    background: #ff2e2e;
+
+    margin: 15px 0 35px;
+
+    border-radius: 50px;
+
+}
+
+/* ===========================
+   Input Fields
+=========================== */
+
+.input-box {
+    position: relative;
+    margin-bottom: 22px;
+}
+
+.icon {
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ff2e2e;
+    font-size: 18px;
+}
+
+.input-box input {
+    width: 100%;
+    height: 62px;
+    padding: 0 20px 0 58px;
+    background: #0f172a;
+    border: 1px solid rgba(255, 255, 255, .08);
+    border-radius: 14px;
+    outline: none;
+    color: #fff;
+    font-size: 16px;
+    transition: .35s;
+}
+
+.input-box input::placeholder {
+    color: #9ca3af;
+}
+
+.input-box input:focus {
+    border-color: #ff2e2e;
+    box-shadow: 0 0 18px rgba(255, 46, 46, .35);
+}
+
+/* ===========================
+   OTP
+=========================== */
+
+.otp-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.otp-row input {
+    flex: 1;
+    height: 62px;
+    padding: 0 18px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, .08);
+    background: #0f172a;
+    color: #fff;
+    outline: none;
+}
+
+.otp-row button {
+    padding: 0 30px;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    background: #ff2e2e;
+    color: #fff;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.otp-row button:hover {
+    background: #ff4a4a;
+    box-shadow: 0 0 18px rgba(255, 0, 0, .45);
+}
+
+/* ===========================
+   Checkbox
+=========================== */
+
+.checkbox{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:12px;
+
+    margin-top:20px;
+
+}
+
+.checkbox input{
+
+    margin-top:4px;
+
+    accent-color:#ff2e2e;
+
+    cursor:pointer;
+
+}
+
+.checkbox label{
+
+    color:#d1d5db;
+
+    font-size:15px;
+
+    line-height:1.6;
+
+    cursor:pointer;
+
+}
+.checkbox p {
+    line-height: 1.6;
+}
+
+/* ===========================
+   Main Button
+=========================== */
+
+.main-btn{
+
+    width:100%;
+
+    height:64px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:linear-gradient(90deg,#ff2e2e,#ff7a00);
+
+    color:#fff;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.main-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+
+        0 0 25px rgba(255,0,0,.55),
+
+        0 0 50px rgba(255,0,0,.25);
+
+}
+
+/* ===========================
+   Right Side
+=========================== */
+
+.right-card {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.info-card {
+
+    background: rgba(8, 12, 20, .82);
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, .08);
+
+    border-radius: 25px;
+
+    padding: 35px;
+
+    box-shadow:
+        0 10px 40px rgba(0, 0, 0, .45),
+        0 0 30px rgba(255, 0, 0, .10);
+
+    transition: all .35s ease;
+
+}
+
+.info-card:hover {
+
+    transform: translateY(-8px);
+
+    border-color: rgba(255, 46, 46, .55);
+
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, .55),
+        0 0 35px rgba(255, 46, 46, .30);
+
+}
+
+
+.rules-card {
+
+    background: rgba(8, 12, 20, .82);
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, .08);
+
+    border-radius: 25px;
+
+    padding: 35px;
+
+    box-shadow:
+        0 10px 40px rgba(0, 0, 0, .45),
+        0 0 30px rgba(255, 0, 0, .10);
+
+    transition: all .35s ease;
+
+}
+
+.rules-card:hover {
+
+    transform: translateY(-8px);
+
+    border-color: rgba(255, 46, 46, .55);
+
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, .55),
+        0 0 35px rgba(255, 46, 46, .30);
+
+}
+
+.card-icon {
+
+    color: #ff2e2e;
+
+    font-size: 46px;
+
+    margin-bottom: 20px;
+
+}
+
+.info-card h2,
+.rules-card h2 {
+
+    color: #fff;
+
+    margin-bottom: 25px;
+
+    font-size: 26px;
+
+}
+
+.info-row {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 16px 0;
+
+    border-bottom: 1px solid rgba(255, 255, 255, .08);
+
+}
+
+.info-row:last-child {
+
+    border-bottom: none;
+
+}
+
+.info-row span {
+
+    color: #cfcfcf;
+
+}
+
+.info-row strong {
+
+    color: #fff;
+
+}
+
+.rules-card ul {
+
+    list-style: none;
+
+}
+
+.rules-card li {
+
+    position: relative;
+
+    padding-left: 28px;
+
+    margin-bottom: 18px;
+
+    color: #ddd;
+
+    line-height: 1.7;
+
+}
+
+.rules-card li::before {
+
+    content: "✓";
+
+    position: absolute;
+
+    left: 0;
+
+    color: #ff2e2e;
+
+    font-weight: bold;
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:992px) {
+
+    .register-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+@media(max-width:768px) {
+
+    .register {
+
+        padding: 100px 20px 60px;
+
+    }
+
+    .hero-title h1 {
+
+        font-size: 42px;
+
+    }
+
+    .hero-title p {
+
+        font-size: 16px;
+
+    }
+
+    .left-card,
+    .info-card,
+    .rules-card {
+
+        padding: 25px;
+
+    }
+
+    .otp-row {
+
+        flex-direction: column;
+
+    }
+
+    .otp-row button {
+
+        height: 60px;
+
+    }
+
+    .back-btn {
+
+        font-size: 14px;
+
+    }
+
+}
+
+@media(max-width:480px) {
+
+    .hero-title h1 {
+
+        font-size: 34px;
+
+    }
+
+    .left-card h2,
+    .info-card h2,
+    .rules-card h2 {
+
+        font-size: 22px;
+
+    }
+
+}
+.left-card,
+.info-card,
+.rules-card{
+
+    animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================
+   Error Message
+=========================== */
+
+.error-text{
+
+    display:flex;
+
+    align-items:center;
+
+    color:#ff3b3b;
+
+    background:rgba(255,59,59,.12);
+
+    border-left:4px solid #ff3b3b;
+
+    padding:10px 14px;
+
+    margin-top:8px;
+
+    margin-bottom:10px;
+
+    border-radius:8px;
+
+    font-size:14px;
+
+    font-weight:700;
+
+    text-shadow:0 0 10px rgba(255,59,59,.35);
+
+}
+
+@media (max-width:1200px){
+
+.register-grid{
+
+    grid-template-columns:1fr;
+
+    gap:35px;
+
+}
+
+.hero-title h1{
+
+    font-size:70px;
+
+}
+
+}
+
+@media (max-width:992px){
+
+.register{
+
+    padding:110px 30px 60px;
+
+}
+
+.hero-title h1{
+
+    font-size:58px;
+
+}
+
+.hero-title p{
+
+    font-size:18px;
+
+}
+
+.left-card,
+.info-card,
+.rules-card{
+
+    padding:30px;
+
+}
+
+}
+
+@media (max-width:768px){
+
+.register{
+
+    padding:90px 20px 50px;
+
+}
+
+.top-area{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.back-btn{
+
+    font-size:14px;
+
+    padding:10px 18px;
+
+}
+
+.hero-title{
+
+    text-align:center;
+
+}
+
+.hero-title h1{
+
+    font-size:42px;
+
+}
+
+.hero-line{
+
+    width:120px;
+
+}
+
+.hero-title p{
+
+    font-size:15px;
+
+    line-height:1.6;
+
+}
+
+.register-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.left-card,
+.info-card,
+.rules-card{
+
+    padding:25px;
+
+}
+
+.input-box{
+
+    height:55px;
+
+}
+
+.input-box input{
+
+    font-size:15px;
+
+}
+
+.otp-row{
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.otp-row button{
+
+    width:100%;
+
+}
+
+.main-btn{
+
+    width:100%;
+
+}
+
+.checkbox{
+
+    align-items:flex-start;
+
+}
+
+}
+
+@media (max-width:480px){
+
+.hero-title h1{
+
+    font-size:34px;
+
+}
+
+.hero-title p{
+
+    font-size:14px;
+
+}
+
+.left-card h2,
+.info-card h2,
+.rules-card h2{
+
+    font-size:22px;
+
+}
+
+.input-box{
+
+    padding:0 15px;
+
+}
+
+.input-box input{
+
+    font-size:14px;
+
+}
+
+.icon{
+
+    font-size:16px;
+
+}
+
+.info-row{
+
+    font-size:14px;
+
+}
+
+.rules-card li{
+
+    font-size:14px;
+
+}
+
+.error-text{
+
+    font-size:13px;
+
+}
+
+}
